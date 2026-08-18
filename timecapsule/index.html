@@ -90,18 +90,31 @@
     <nav class="bg-white/80 dark:bg-zinc-950/80 backdrop-blur-lg border-b border-zinc-200 dark:border-zinc-800 sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6">
             <div class="flex justify-between items-center h-16">
-                <!-- Logo -->
                 <a href="/" class="flex items-center gap-x-3 group">
-                    <div class="w-8 h-8 flex items-center justify-center">
-                        <img src="/assets/images/logo-fikri.png" alt="Fikri Sujud">
-                    </div>
-                    <span class="font-semibold text-xl tracking-tight group-hover:text-zinc-600 dark:group-hover:text-zinc-300 transition-colors">
-                        Fikri Sujud
-                    </span>
+                    <div class="w-8 h-8 flex items-center justify-center"><img src="/assets/images/logo-fikri.png" alt="Fikri Sujud"></div>
+                    <span class="font-semibold text-xl tracking-tight group-hover:text-zinc-600 dark:group-hover:text-zinc-300 transition-colors">Fikri Sujud</span>
                 </a>
-                
-                <div class="flex items-center gap-x-6 text-sm">
-                    <a href="/" class="hover:text-zinc-600 dark:hover:text-zinc-300 transition-colors">Home</a>
+                <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                    <a href="/" class="hover:text-zinc-500 transition-colors">Home</a>
+                    <a href="/pengalaman/" class="hover:text-zinc-500 transition-colors">Pengalaman</a>
+                    <a href="/timecapsule/" class="text-zinc-500">Timecapsule</a>
+                    <a href="/blog/" class="hover:text-zinc-500 transition-colors">Blog</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden w-10 h-10 flex items-center justify-center text-zinc-500 hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-zinc-950 border-t border-zinc-200 dark:border-zinc-800">
+            <div class="px-6 py-4 flex flex-col gap-y-3 text-sm">
+                <a href="/" class="mt-2">Home</a>
+                <a href="/pengalaman/" class="mt-2">Pengalaman</a>
+                <a href="/timecapsule/" class="mt-2 text-zinc-500">Timecapsule</a>
+                <a href="/blog/" class="mt-2 mb-2">Blog</a>
+                <div class="pt-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col gap-y-3">
+                    <a href="https://github.com/soulightric" target="_blank" class="flex items-center gap-x-2 py-2"><i class="fab fa-github mr-2"></i> GitHub</a>
+                    <a href="https://www.youtube.com/@Etherthink" target="_blank" class="flex items-center gap-x-2 py-2"><i class="fab fa-youtube mr-2"></i> Youtube</a>
+                    <a href="mailto:fikrizeronine@gmail.com" class="bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 font-semibold py-2.5 text-center">Hubungi Saya</a>
                 </div>
             </div>
         </div>
@@ -342,6 +355,15 @@
 
         // Inisialisasi
         function initTimeCapsule() {
+            const mobileMenuButton = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                const isOpen = !mobileMenu.classList.toggle('hidden');
+                mobileMenuButton.setAttribute('aria-expanded', String(isOpen));
+                mobileMenuButton.setAttribute('aria-label', isOpen ? 'Tutup menu' : 'Buka menu');
+                mobileMenuButton.querySelector('i').className = isOpen ? 'fas fa-xmark text-xl' : 'fas fa-bars text-xl';
+            });
+
             renderGallery();
 
             // Close modal with Escape
