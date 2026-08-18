@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog | Fikri Sujud</title>
+  <title>Blog \ Fikri Sujud</title>
   <meta name="description" content="Catatan Fikri Sujud tentang jaringan, Linux, web development, AI, dan proses belajar.">
   <meta name="author" content="Fikri Sujud">
   <meta property="og:type" content="website">
@@ -64,12 +64,12 @@
 
     <section class="max-w-7xl mx-auto px-6 py-12">
       <div class="grid lg:grid-cols-5 gap-10 items-stretch">
-        <button data-article="network" class="lg:col-span-3 text-left border border-zinc-200 dark:border-zinc-800 p-7 md:p-10 hover:border-zinc-500 dark:hover:border-zinc-500 transition-colors">
+        <a href="/blog/memahami-jaringan-dari-hal-hal-kecil/" class="lg:col-span-3 block text-left border border-zinc-200 dark:border-zinc-800 p-7 md:p-10 hover:border-zinc-500 dark:hover:border-zinc-500 transition-colors">
           <div class="flex items-center justify-between gap-4 mb-14"><span class="text-xs font-semibold tracking-widest text-emerald-600 dark:text-emerald-400">FEATURED · JARINGAN</span><i class="fas fa-arrow-up-right-from-square text-zinc-400"></i></div>
           <h2 class="text-3xl md:text-4xl tracking-tight">Memahami jaringan dari hal-hal kecil</h2>
           <p class="mt-4 text-zinc-600 dark:text-zinc-400 max-w-xl">Beberapa catatan setelah kembali membongkar cara perangkat berbicara satu sama lain, dari kabel hingga paket data.</p>
           <div class="mt-8 text-sm text-zinc-500">12 Agustus 2026 · 6 menit baca</div>
-        </button>
+        </a>
         <div class="lg:col-span-2 grid sm:grid-cols-2 lg:grid-cols-1 gap-4">
           <div class="bg-zinc-100 dark:bg-zinc-900 p-6 flex flex-col justify-between"><i class="fas fa-pen-nib text-xl mb-10"></i><div><p class="text-2xl heading-font">Menulis untuk memahami.</p><p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Bukan sekadar dokumentasi, tapi cara mengurai pikiran.</p></div></div>
           <div class="border border-zinc-200 dark:border-zinc-800 p-6 flex items-end justify-between"><div><p class="text-xs uppercase tracking-widest text-zinc-500">Tulisan terbit</p><p class="text-4xl heading-font mt-2">06</p></div><i class="fas fa-book-open text-zinc-400"></i></div>
@@ -94,19 +94,19 @@
   </dialog>
   <script>
     const articles = [
-      { id: 'network', category: 'Jaringan', title: 'Memahami jaringan dari hal-hal kecil', date: '12 Agustus 2026', read: '6 menit baca', excerpt: 'Beberapa catatan setelah kembali membongkar cara perangkat berbicara satu sama lain.', content: '<p>Jaringan terasa rumit ketika kita melihatnya sebagai kumpulan istilah. Namun, semuanya berawal dari pertanyaan sederhana: bagaimana satu perangkat menemukan perangkat lain?</p><h3>Mulai dari peta</h3><p>Sebelum menyentuh konfigurasi, saya biasanya menggambar peta kecil: siapa yang terhubung, alamat mana yang digunakan, dan ke mana data harus pergi. Peta ini membuat masalah yang abstrak menjadi terlihat.</p><p>Dari sana, konsep seperti IP address, gateway, dan DNS terasa lebih masuk akal. Belajar jaringan bukan tentang menghafal perintah, tetapi membangun kebiasaan membaca alur.</p>' },
-      { id: 'linux', category: 'Linux', title: 'Linux sebagai ruang belajar yang jujur', date: '04 Agustus 2026', read: '5 menit baca', excerpt: 'Mengapa server dan terminal menjadi cara saya memahami sistem dengan lebih baik.', content: '<p>Linux memberi umpan balik yang jelas. Ketika sesuatu gagal, biasanya ada pesan yang bisa dibaca dan ditelusuri.</p><h3>Belajar lewat terminal</h3><p>Terminal memaksa saya memahami apa yang sebenarnya terjadi di balik antarmuka. Dari permission hingga proses yang berjalan, setiap langkah meninggalkan jejak yang bisa dipelajari.</p>' },
-      { id: 'web', category: 'Web', title: 'Membangun halaman yang terasa personal', date: '27 Juli 2026', read: '4 menit baca', excerpt: 'Tentang memilih detail kecil yang membuat portofolio tidak terasa seperti template.', content: '<p>Portofolio yang baik tidak harus ramai. Ia cukup jujur menunjukkan cara berpikir, pekerjaan yang pernah dilakukan, dan arah yang ingin dituju.</p><p>Saya lebih memilih sistem visual yang tenang, tipografi yang kuat, dan interaksi yang membantu pengunjung menemukan konteks.</p>' },
-      { id: 'ai', category: 'AI', title: 'AI sebagai partner berpikir', date: '15 Juli 2026', read: '4 menit baca', excerpt: 'Catatan tentang memakai AI untuk mempercepat eksplorasi tanpa menyerahkan keputusan.', content: '<p>AI paling berguna ketika dipakai untuk memperluas pertanyaan. Ia membantu membuat kemungkinan menjadi lebih banyak, tetapi keputusan akhir tetap membutuhkan pemahaman manusia.</p><p>Karena itu, saya selalu memeriksa kembali hasilnya, menguji asumsi, dan menjaga agar arah proyek tetap datang dari kebutuhan nyata.</p>' },
-      { id: 'proses', category: 'Proses', title: 'Mencatat progres kecil setiap hari', date: '02 Juli 2026', read: '3 menit baca', excerpt: 'Kebiasaan sederhana yang membantu saya tidak kehilangan arah saat belajar banyak hal.', content: '<p>Progress tidak selalu terlihat sebagai fitur baru. Kadang ia hadir sebagai satu konsep yang akhirnya dipahami atau satu masalah yang berhasil dijelaskan.</p><p>Mencatat progres membuat langkah kecil itu tetap terlihat. Dari sanalah konsistensi tumbuh.</p>' },
-      { id: 'etherthink', category: 'Web', title: 'Mengapa Etherthink harus terus dibangun', date: '18 Juni 2026', read: '5 menit baca', excerpt: 'Tentang proyek personal yang menjadi tempat bertemu antara rasa ingin tahu dan eksperimen.', content: '<p>Etherthink adalah ruang untuk menguji ide tanpa menunggu semuanya sempurna. Ia berkembang bersama proses belajar saya.</p><p>Setiap halaman, video, dan percobaan kecil menjadi bagian dari arsip perjalanan yang bisa dibuka kembali.</p>' }
+      { id: 'network', slug: 'memahami-jaringan-dari-hal-hal-kecil', category: 'Jaringan', title: 'Memahami jaringan dari hal-hal kecil', date: '12 Agustus 2026', read: '6 menit baca', excerpt: 'Beberapa catatan setelah kembali membongkar cara perangkat berbicara satu sama lain.', content: '<p>Jaringan terasa rumit ketika kita melihatnya sebagai kumpulan istilah. Namun, semuanya berawal dari pertanyaan sederhana: bagaimana satu perangkat menemukan perangkat lain?</p><h3>Mulai dari peta</h3><p>Sebelum menyentuh konfigurasi, saya biasanya menggambar peta kecil: siapa yang terhubung, alamat mana yang digunakan, dan ke mana data harus pergi. Peta ini membuat masalah yang abstrak menjadi terlihat.</p><p>Dari sana, konsep seperti IP address, gateway, dan DNS terasa lebih masuk akal. Belajar jaringan bukan tentang menghafal perintah, tetapi membangun kebiasaan membaca alur.</p>' },
+      { id: 'linux', slug: 'linux-sebagai-ruang-belajar-yang-jujur', category: 'Linux', title: 'Linux sebagai ruang belajar yang jujur', date: '04 Agustus 2026', read: '5 menit baca', excerpt: 'Mengapa server dan terminal menjadi cara saya memahami sistem dengan lebih baik.' },
+      { id: 'web', slug: 'membangun-halaman-yang-terasa-personal', category: 'Web', title: 'Membangun halaman yang terasa personal', date: '27 Juli 2026', read: '4 menit baca', excerpt: 'Tentang memilih detail kecil yang membuat portofolio tidak terasa seperti template.' },
+      { id: 'ai', slug: 'ai-sebagai-partner-berpikir', category: 'AI', title: 'AI sebagai partner berpikir', date: '15 Juli 2026', read: '4 menit baca', excerpt: 'Catatan tentang memakai AI untuk mempercepat eksplorasi tanpa menyerahkan keputusan.' },
+      { id: 'proses', slug: 'mencatat-progres-kecil-setiap-hari', category: 'Proses', title: 'Mencatat progres kecil setiap hari', date: '02 Juli 2026', read: '3 menit baca', excerpt: 'Kebiasaan sederhana yang membantu saya tidak kehilangan arah saat belajar banyak hal.' },
+      { id: 'etherthink', slug: 'mengapa-etherthink-harus-terus-dibangun', category: 'Web', title: 'Mengapa Etherthink harus terus dibangun', date: '18 Juni 2026', read: '5 menit baca', excerpt: 'Tentang proyek personal yang menjadi tempat bertemu antara rasa ingin tahu dan eksperimen.' }
     ];
     let activeFilter = 'Semua';
     const list = document.getElementById('article-list');
     function render() {
       const query = document.getElementById('search').value.toLowerCase();
       const visible = articles.filter(a => (activeFilter === 'Semua' || a.category === activeFilter) && `${a.title} ${a.excerpt} ${a.category}`.toLowerCase().includes(query));
-      list.innerHTML = visible.map(a => `<article class="article-card border-b border-zinc-200 dark:border-zinc-800 pb-6"><button data-article="${a.id}" class="article-open text-left w-full"><div class="flex items-center justify-between text-xs text-zinc-500 mb-5"><span class="uppercase tracking-widest">${a.category}</span><span>${a.read}</span></div><h2 class="text-2xl tracking-tight">${a.title}</h2><p class="mt-3 text-sm leading-6 text-zinc-600 dark:text-zinc-400">${a.excerpt}</p><p class="mt-5 text-xs text-zinc-500">${a.date} <span class="mx-2">·</span> Baca selengkapnya <i class="fas fa-arrow-right ml-1"></i></p></button></article>`).join('');
+      list.innerHTML = visible.map(a => `<article class="article-card border-b border-zinc-200 dark:border-zinc-800 pb-6"><a href="/blog/${a.slug}/" class="article-open text-left w-full block"><div class="flex items-center justify-between text-xs text-zinc-500 mb-5"><span class="uppercase tracking-widest">${a.category}</span><span>${a.read}</span></div><h2 class="text-2xl tracking-tight">${a.title}</h2><p class="mt-3 text-sm leading-6 text-zinc-600 dark:text-zinc-400">${a.excerpt}</p><p class="mt-5 text-xs text-zinc-500">${a.date} <span class="mx-2">·</span> Baca selengkapnya <i class="fas fa-arrow-right ml-1"></i></p></a></article>`).join('');
       document.getElementById('empty-state').classList.toggle('hidden', visible.length > 0);
       document.querySelectorAll('[data-article]').forEach(button => button.addEventListener('click', () => openArticle(button.dataset.article)));
     }
