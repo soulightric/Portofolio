@@ -1,37 +1,87 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog \ Fikri Sujud</title>
-  <meta name="description" content="Catatan Fikri Sujud tentang jaringan, Linux, web development, AI, dan proses belajar.">
-  <meta name="author" content="Fikri Sujud">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Catatan Fikri Sujud">
-  <meta property="og:description" content="Tulisan pendek tentang teknologi dan proses membangun sesuatu dari Barru.">
-  <link rel="icon" href="/assets/images/favicon.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog \ Fikri Sujud</title>
+    <meta name="description" content="Catatan Fikri Sujud tentang jaringan, Linux, web development, AI, dan proses belajar">
+    <meta name="/robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fs.etherthink.xyz/blog/index.html">
+    <meta property="og:title" content="Fikri Sujud \ Blog">
+    <meta property="og:description" content="Tulisan pendek tentang teknologi dan proses membangun sesuatu dari Barru">
+    <meta property="og:image" content="/assets/images/og-image-main.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://fs.etherthink.xyz/blog/index.html">
+    <meta property="twitter:title" content="Fikri Sujud \ Blog">
+    <meta property="twitter:description" content="Tulisan pendek tentang teknologi dan proses membangun sesuatu dari Barru">
+    <meta property="twitter:image" content="/assets/images/og-image-main.png">
+
+    <link rel="icon" href="/assets/images/favicon.ico">
+
+    <!-- Fonts & Styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <style>
-    :root { --font-primary: 'Space Grotesk', system-ui, sans-serif; --font-secondary: 'Inter', system-ui, sans-serif; }
-    body { font-family: var(--font-secondary); }
-    h1, h2, h3, nav a, .heading-font { font-family: var(--font-primary); font-weight: 600; }
-    .article-card { transition: border-color .2s, transform .2s; }
-    .article-card:hover { transform: translateY(-3px); }
-    .article-content p { margin: 1rem 0; line-height: 1.8; }
-    .article-content h3 { font-size: 1.25rem; margin-top: 1.5rem; }
+    :root {
+      --font-primary: 'Space Grotesk', system-ui, sans-serif;
+      --font-secondary: 'Inter', system-ui, sans-serif;
+    }
+
+    body {
+      font-family: var(--font-secondary);
+    }
+
+    h1,
+    h2,
+    h3,
+    nav a,
+    .heading-font {
+      font-family: var(--font-primary);
+      font-weight: 600;
+    }
+
+    .article-card {
+      transition: border-color .2s, transform .2s;
+    }
+
+    .article-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .article-content p {
+      margin: 1rem 0;
+      line-height: 1.8;
+    }
+
+    .article-content h3 {
+      font-size: 1.25rem;
+      margin-top: 1.5rem;
+    }
   </style>
 </head>
+
 <body class="bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-200">
-  <nav class="bg-white/80 dark:bg-zinc-950/80 backdrop-blur-lg border-b border-zinc-200 dark:border-zinc-800 sticky top-0 z-50">
+  <nav
+    class="bg-white/80 dark:bg-zinc-950/80 backdrop-blur-lg border-b border-zinc-200 dark:border-zinc-800 sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-6">
       <div class="flex justify-between items-center h-16">
         <a href="/" class="flex items-center gap-x-3 group">
-          <div class="w-8 h-8 flex items-center justify-center"><img src="/assets/images/logo-fikri.png" alt="Fikri Sujud"></div>
-          <span class="font-semibold text-xl tracking-tight group-hover:text-zinc-600 dark:group-hover:text-zinc-300 transition-colors">Fikri Sujud</span>
+          <div class="w-8 h-8 flex items-center justify-center"><img src="/assets/images/logo-fikri.png"
+              alt="Fikri Sujud"></div>
+          <span
+            class="font-semibold text-xl tracking-tight group-hover:text-zinc-600 dark:group-hover:text-zinc-300 transition-colors">Fikri
+            Sujud</span>
         </a>
         <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
           <a href="/" class="hover:text-zinc-500 transition-colors">Home</a>
@@ -39,17 +89,29 @@
           <a href="/timecapsule/" class="hover:text-zinc-500 transition-colors">Timecapsule</a>
           <a href="/blog/" class="text-zinc-500">Blog</a>
         </div>
-        <button id="mobile-menu-btn" class="md:hidden w-10 h-10 flex items-center justify-center text-zinc-500 hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
+        <button id="mobile-menu-btn"
+          class="md:hidden w-10 h-10 flex items-center justify-center text-zinc-500 hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors"
+          aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
           <i class="fas fa-bars text-xl"></i>
         </button>
       </div>
     </div>
-    <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-zinc-950 border-t border-zinc-200 dark:border-zinc-800">
+    <div id="mobile-menu"
+      class="hidden md:hidden bg-white dark:bg-zinc-950 border-t border-zinc-200 dark:border-zinc-800">
       <div class="px-6 py-4 flex flex-col gap-y-3 text-sm">
         <a href="/" class="py-2">Home</a>
         <a href="/pengalaman/" class="py-2">Pengalaman</a>
         <a href="/timecapsule/" class="py-2">Timecapsule</a>
         <a href="/blog/" class="py-2 text-zinc-500">Blog</a>
+        <div class="pt-3 border-t border-zinc-200 dark:border-zinc-800 flex flex-col gap-y-3">
+          <a href="https://github.com/soulightric" target="_blank" rel="noopener noreferrer"
+            class="flex items-center gap-x-2 py-2"><i class="fab fa-github mr-2"></i> GitHub</a>
+          <a href="https://www.youtube.com/@Etherthink" target="_blank" rel="noopener noreferrer"
+            class="flex items-center gap-x-2 py-2"><i class="fab fa-youtube mr-2"></i> Youtube</a>
+          <a href="mailto:fikrizeronine@gmail.com"
+            class="bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 font-semibold py-2.5 text-center">Hubungi
+            Saya</a>
+        </div>
       </div>
     </div>
   </nav>
@@ -58,48 +120,86 @@
     <header class="max-w-7xl mx-auto px-6 pt-14 pb-10 border-b border-zinc-200 dark:border-zinc-800">
       <div class="max-w-2xl">
         <h1 class="text-5xl font-semibold tracking-tighter">Blog &amp; Catatan</h1>
-        <p class="mt-4 text-xl text-zinc-600 dark:text-zinc-400">Tempat saya menyimpan hal-hal yang saya pelajari, bangun, dan pikirkan seputar teknologi.</p>
+        <p class="mt-4 text-xl text-zinc-600 dark:text-zinc-400">Tempat saya menyimpan hal-hal yang saya pelajari,
+          bangun, dan pikirkan seputar teknologi.</p>
       </div>
     </header>
 
     <section class="max-w-7xl mx-auto px-6 py-12">
       <div class="grid lg:grid-cols-5 gap-10 items-stretch">
-        <a href="/blog/memahami-jaringan-dari-hal-hal-kecil/" class="lg:col-span-3 block text-left border border-zinc-200 dark:border-zinc-800 p-7 md:p-10 hover:border-zinc-500 dark:hover:border-zinc-500 transition-colors">
-          <div class="flex items-center justify-between gap-4 mb-14"><span class="text-xs font-semibold tracking-widest text-emerald-600 dark:text-emerald-400">FEATURED · JARINGAN</span><i class="fas fa-arrow-up-right-from-square text-zinc-400"></i></div>
-          <h2 class="text-3xl md:text-4xl tracking-tight">Memahami jaringan dari hal-hal kecil</h2>
-          <p class="mt-4 text-zinc-600 dark:text-zinc-400 max-w-xl">Beberapa catatan setelah kembali membongkar cara perangkat berbicara satu sama lain, dari kabel hingga paket data.</p>
-          <div class="mt-8 text-sm text-zinc-500">12 Agustus 2026 · 6 menit baca</div>
+        <a href="/blog/kenapa-etherthink-dibuat/""
+          class=" lg:col-span-3 block text-left border border-zinc-200 dark:border-zinc-800 p-7 md:p-10
+          hover:border-zinc-500 dark:hover:border-zinc-500 transition-colors">
+          <div class="flex items-center justify-between gap-4 mb-14"><span
+              class="text-xs font-semibold tracking-widest text-emerald-600 dark:text-emerald-400">Etherthink</span><i
+              class="fas fa-arrow-up-right-from-square text-zinc-400"></i></div>
+          <h2 class="text-3xl md:text-4xl tracking-tight">Kenapa Etherthink Dibuat?</h2>
+          <p class="mt-4 text-zinc-600 dark:text-zinc-400 max-w-xl">Catatan tentang kenapa Etherthink dibuat, dan
+            bagaimana saya melihatnya sebagai bagian dari perjalanan pribadi.</p>
+          <div class="mt-8 text-sm text-zinc-500">01 Januari 2024 · 4 menit baca</div>
         </a>
         <div class="lg:col-span-2 grid sm:grid-cols-2 lg:grid-cols-1 gap-4">
-          <div class="bg-zinc-100 dark:bg-zinc-900 p-6 flex flex-col justify-between"><i class="fas fa-pen-nib text-xl mb-10"></i><div><p class="text-2xl heading-font">Menulis untuk memahami.</p><p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Bukan sekadar dokumentasi, tapi cara mengurai pikiran.</p></div></div>
-          <div class="border border-zinc-200 dark:border-zinc-800 p-6 flex items-end justify-between"><div><p class="text-xs uppercase tracking-widest text-zinc-500">Tulisan terbit</p><p class="text-4xl heading-font mt-2">06</p></div><i class="fas fa-book-open text-zinc-400"></i></div>
+          <div class="bg-zinc-100 dark:bg-zinc-900 p-6 flex flex-col justify-between"><i
+              class="fas fa-pen-nib text-xl mb-10"></i>
+            <div>
+              <p class="text-2xl heading-font">Don't judge a book by its cover.</p>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Bukan sekadar dokumentasi, tapi cara mengurai
+                pikiran.</p>
+            </div>
+          </div>
+          <div class="border border-zinc-200 dark:border-zinc-800 p-6 flex items-end justify-between">
+            <div>
+              <p class="text-xs uppercase tracking-widest text-zinc-500">Tulisan terbit</p>
+              <p class="text-4xl heading-font mt-2">01</p>
+            </div><i class="fas fa-book-open text-zinc-400"></i>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="max-w-7xl mx-auto px-6 pb-20">
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-5 border-t border-zinc-200 dark:border-zinc-800 pt-8 mb-8">
-        <div class="flex flex-wrap gap-2" id="filters"><button data-filter="Semua" class="filter-btn px-4 py-2 text-sm bg-zinc-900 text-white dark:bg-white dark:text-zinc-900">Semua</button><button data-filter="Web" class="filter-btn px-4 py-2 text-sm border border-zinc-300 dark:border-zinc-700">Web</button><button data-filter="Linux" class="filter-btn px-4 py-2 text-sm border border-zinc-300 dark:border-zinc-700">Linux</button><button data-filter="AI" class="filter-btn px-4 py-2 text-sm border border-zinc-300 dark:border-zinc-700">AI</button><button data-filter="Proses" class="filter-btn px-4 py-2 text-sm border border-zinc-300 dark:border-zinc-700">Proses</button></div>
-        <label class="relative w-full md:w-64"><i class="fas fa-search absolute left-3 top-3 text-zinc-400 text-sm"></i><input id="search" type="search" placeholder="Cari tulisan..." class="w-full border border-zinc-300 dark:border-zinc-700 bg-transparent pl-9 pr-3 py-2 text-sm outline-none focus:border-zinc-900 dark:focus:border-white"></label>
+      <div
+        class="flex flex-col md:flex-row md:items-center justify-between gap-5 border-t border-zinc-200 dark:border-zinc-800 pt-8 mb-8">
+        <div class="flex flex-wrap gap-2" id="filters">
+          <button data-filter="Semua"
+            class="filter-btn px-4 py-2 text-sm bg-zinc-900 text-white dark:bg-white dark:text-zinc-900">Semua</button>
+          <button data-filter="Etherthink"
+            class="filter-btn px-4 py-2 text-sm border border-zinc-300 dark:border-zinc-700">Etherthink</button>
+        </div>
+        <label class="relative w-full md:w-64"><i
+            class="fas fa-search absolute left-3 top-3 text-zinc-400 text-sm"></i><input id="search" type="search"
+            placeholder="Cari tulisan..."
+            class="w-full border border-zinc-300 dark:border-zinc-700 bg-transparent pl-9 pr-3 py-2 text-sm outline-none focus:border-zinc-900 dark:focus:border-white"></label>
       </div>
       <div id="article-list" class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-8"></div>
       <p id="empty-state" class="hidden py-16 text-center text-zinc-500">Tidak ada tulisan yang cocok.</p>
     </section>
   </main>
 
-  <footer class="border-t border-zinc-200 dark:border-zinc-800"><div class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row gap-3 justify-between text-sm text-zinc-500"><span>© 2026 Fikri Sujud</span><a href="/" class="hover:text-zinc-900 dark:hover:text-white">Kembali ke beranda <i class="fas fa-arrow-right ml-1"></i></a></div></footer>
+  <footer class="border-t border-zinc-200 dark:border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row gap-3 justify-between text-sm text-zinc-500">
+      <span>© 2026 Fikri Sujud</span><a href="/" class="hover:text-zinc-900 dark:hover:text-white">Kembali ke beranda <i
+          class="fas fa-arrow-right ml-1"></i></a>
+    </div>
+  </footer>
 
-  <dialog id="article-modal" class="w-[min(720px,calc(100%-2rem))] max-h-[88vh] bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-200 p-0 backdrop:bg-zinc-950/70">
-    <div class="p-7 md:p-10"><div class="flex justify-between gap-6"><div><p id="modal-category" class="text-xs tracking-widest text-emerald-600 uppercase"></p><h2 id="modal-title" class="text-3xl md:text-4xl tracking-tight mt-3"></h2><p id="modal-meta" class="text-sm text-zinc-500 mt-3"></p></div><button id="close-modal" aria-label="Tutup artikel" class="w-9 h-9 shrink-0 hover:bg-zinc-100 dark:hover:bg-zinc-900"><i class="fas fa-xmark"></i></button></div><div id="modal-content" class="article-content mt-8 text-zinc-600 dark:text-zinc-300"></div></div>
+  <dialog id="article-modal"
+    class="w-[min(720px,calc(100%-2rem))] max-h-[88vh] bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-200 p-0 backdrop:bg-zinc-950/70">
+    <div class="p-7 md:p-10">
+      <div class="flex justify-between gap-6">
+        <div>
+          <p id="modal-category" class="text-xs tracking-widest text-emerald-600 uppercase"></p>
+          <h2 id="modal-title" class="text-3xl md:text-4xl tracking-tight mt-3"></h2>
+          <p id="modal-meta" class="text-sm text-zinc-500 mt-3"></p>
+        </div><button id="close-modal" aria-label="Tutup artikel"
+          class="w-9 h-9 shrink-0 hover:bg-zinc-100 dark:hover:bg-zinc-900"><i class="fas fa-xmark"></i></button>
+      </div>
+      <div id="modal-content" class="article-content mt-8 text-zinc-600 dark:text-zinc-300"></div>
+    </div>
   </dialog>
   <script>
     const articles = [
-      { id: 'network', slug: 'memahami-jaringan-dari-hal-hal-kecil', category: 'Jaringan', title: 'Memahami jaringan dari hal-hal kecil', date: '12 Agustus 2026', read: '6 menit baca', excerpt: 'Beberapa catatan setelah kembali membongkar cara perangkat berbicara satu sama lain.', content: '<p>Jaringan terasa rumit ketika kita melihatnya sebagai kumpulan istilah. Namun, semuanya berawal dari pertanyaan sederhana: bagaimana satu perangkat menemukan perangkat lain?</p><h3>Mulai dari peta</h3><p>Sebelum menyentuh konfigurasi, saya biasanya menggambar peta kecil: siapa yang terhubung, alamat mana yang digunakan, dan ke mana data harus pergi. Peta ini membuat masalah yang abstrak menjadi terlihat.</p><p>Dari sana, konsep seperti IP address, gateway, dan DNS terasa lebih masuk akal. Belajar jaringan bukan tentang menghafal perintah, tetapi membangun kebiasaan membaca alur.</p>' },
-      { id: 'linux', slug: 'linux-sebagai-ruang-belajar-yang-jujur', category: 'Linux', title: 'Linux sebagai ruang belajar yang jujur', date: '04 Agustus 2026', read: '5 menit baca', excerpt: 'Mengapa server dan terminal menjadi cara saya memahami sistem dengan lebih baik.' },
-      { id: 'web', slug: 'membangun-halaman-yang-terasa-personal', category: 'Web', title: 'Membangun halaman yang terasa personal', date: '27 Juli 2026', read: '4 menit baca', excerpt: 'Tentang memilih detail kecil yang membuat portofolio tidak terasa seperti template.' },
-      { id: 'ai', slug: 'ai-sebagai-partner-berpikir', category: 'AI', title: 'AI sebagai partner berpikir', date: '15 Juli 2026', read: '4 menit baca', excerpt: 'Catatan tentang memakai AI untuk mempercepat eksplorasi tanpa menyerahkan keputusan.' },
-      { id: 'proses', slug: 'mencatat-progres-kecil-setiap-hari', category: 'Proses', title: 'Mencatat progres kecil setiap hari', date: '02 Juli 2026', read: '3 menit baca', excerpt: 'Kebiasaan sederhana yang membantu saya tidak kehilangan arah saat belajar banyak hal.' },
-      { id: 'etherthink', slug: 'mengapa-etherthink-harus-terus-dibangun', category: 'Web', title: 'Mengapa Etherthink harus terus dibangun', date: '18 Juni 2026', read: '5 menit baca', excerpt: 'Tentang proyek personal yang menjadi tempat bertemu antara rasa ingin tahu dan eksperimen.' }
+      { id: 'etherthink', slug: 'kenapa-etherthink-dibuat', category: 'Etherthink', title: 'Kenapa Etherthink Dibuat?', date: '01 Januari 2024', read: '4 menit baca', excerpt: 'Catatan tentang kenapa Etherthink dibuat, dan bagaimana saya melihatnya sebagai bagian dari perjalanan pribadi.', content: '<p>Etherthink dibuat sebagai tempat untuk mencatat dan berbagi pemahaman saya tentang berbagai topik teknologi dan pemikiran. Saya percaya bahwa menulis adalah cara yang baik untuk memahami sesuatu dengan lebih dalam.</p><h3>Perjalanan Pribadi</h3><p>Proyek ini dimulai sebagai refleksi pribadi, tetapi saya berharap bisa membantu orang lain yang memiliki minat serupa. Setiap artikel adalah langkah dalam perjalanan belajar saya.</p>' },
     ];
     let activeFilter = 'Semua';
     const list = document.getElementById('article-list');
@@ -124,4 +224,5 @@
     render();
   </script>
 </body>
+
 </html>
