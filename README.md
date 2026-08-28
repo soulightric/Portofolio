@@ -5,6 +5,5 @@ Portofolio Fikri Sujud
 - Timecapsule
 
 **Coming Soon**
-- Blog
 - Showcase
 - Project
